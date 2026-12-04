@@ -44,7 +44,8 @@ class App:
     def download(self, link):
         opts = {
             "outtmpl": str(Path(self.folder) / "%(title).80s.%(ext)s"),
-            "format": "best[ext=mp4]/best",
+            "format": "best",
+"format_sort": ["res", "br"],
             "quiet": True,
         }
         try:
